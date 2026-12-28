@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Contact us | {% endblock %}
+{% block main %}
+<div class="title"><div class="wrap"><h1>Contact us</h1></div></div>
+<div class="meander" aria-hidden="true"></div>
+<div class="wrap text page">
+<p>Call the Parade Hotline at {{ event.phone }}, email <a href="mailto:{{ event.email }}">{{ event.email }}</a> or use this form.</p>
+<iframe class="form" title="Contact form" src="https://docs.google.com/forms/d/1c8iAQ4hSeJYMvAKwq0pxwVPXSbPq001hQoNLEWSttFU/viewform?embedded=true">Loading…</iframe>
+<p><a href="https://docs.google.com/forms/d/1c8iAQ4hSeJYMvAKwq0pxwVPXSbPq001hQoNLEWSttFU/viewform" target="_blank" rel="noopener">Open the form in a new tab</a></p>
+</div>
+{% endblock %}

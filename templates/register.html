@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Register your group | {% endblock %}
+{% block main %}
+<div class="title"><div class="wrap"><h1>Register your group</h1></div></div>
+<div class="meander" aria-hidden="true"></div>
+<div class="wrap text page">
+<p>Proper dress is required to take part. Please read the <a href="{{ url_for('guidelines') }}">parade guidelines</a> first.</p>
+<iframe class="form" title="Parade registration form" src="https://docs.google.com/forms/d/1OvBLSBS9mRoopeQxmuTbT6JEgwQZPhctC1Yd4RoSBeg/viewform?embedded=true">Loading…</iframe>
+<p><a href="https://docs.google.com/forms/d/1OvBLSBS9mRoopeQxmuTbT6JEgwQZPhctC1Yd4RoSBeg/viewform" target="_blank" rel="noopener">Open the form in a new tab</a></p>
+</div>
+{% endblock %}

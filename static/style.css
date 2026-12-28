@@ -1,0 +1,52 @@
+:root { --blue:#0d5eaf; --navy:#082f5c; --sky:#e8f1fa; --ink:#17212e; --white:#fff; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:5rem; }
+body { margin:0; font:1.125rem/1.65 "Source Sans 3",system-ui,sans-serif; color:var(--ink); background:var(--white); }
+h1,h2,blockquote,.brand { font-family:"GFS Didot",Georgia,serif; font-weight:400; line-height:1.15; }
+h2 { font-size:2rem; color:var(--navy); margin:0 0 1rem; }
+a { color:var(--blue); }
+a:focus-visible { outline:3px solid #f2b705; outline-offset:3px; }
+.wrap { width:min(68rem,100% - 2.5rem); margin-inline:auto; }
+.text { max-width:44rem; }
+.skip { position:absolute; left:-999px; }
+.skip:focus { left:1rem; top:1rem; z-index:9; background:var(--white); }
+.bar { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:.5rem 2rem; justify-content:space-between; align-items:center; padding:.7rem 1.25rem; background:var(--white); border-bottom:1px solid var(--sky); }
+.brand { font-size:1.35rem; text-decoration:none; color:var(--navy); }
+nav { display:flex; gap:1.25rem; align-items:center; }
+nav a { text-decoration:none; font-weight:600; }
+.button { display:inline-block; padding:.45rem 1.1rem; background:var(--blue); color:var(--white); border-radius:3px; text-decoration:none; font-weight:700; }
+.button.light { background:var(--white); color:var(--navy); }
+/* Nine stripes, as on the Greek flag */
+.hero { padding:clamp(3rem,9vw,7rem) 0; color:var(--white); background:linear-gradient(90deg,var(--navy) 45%,transparent 90%), repeating-linear-gradient(var(--blue) 0 11.11%,var(--white) 11.11% 22.22%); background-color:var(--navy); }
+h1 { font-size:clamp(2.4rem,6vw,4.5rem); max-width:13em; margin:0; text-wrap:balance; }
+.when { font-size:1.4rem; }
+@media (max-width:50rem) { .hero { background:var(--navy); } }
+.meander { height:24px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0 22H20V2H4V16H14V8H10M20 22H24' fill='none' stroke='%230d5eaf' stroke-width='3'/%3E%3C/svg%3E") repeat-x; }
+section.wrap { padding-block:3rem 0; }
+.split { display:grid; grid-template-columns:2fr 3fr; gap:2.5rem; align-items:start; }
+.split img { width:100%; border:8px solid var(--sky); }
+.band { margin-top:3rem; padding:3rem 0; background:var(--sky); }
+.route { list-style:none; padding:0; }
+.route li { position:relative; padding:0 0 1.1rem 2rem; }
+.route li::before { content:""; position:absolute; left:0; top:.4rem; width:14px; height:14px; border:3px solid var(--blue); border-radius:50%; background:var(--white); z-index:1; }
+.route li:not(:last-child)::after { content:""; position:absolute; left:8px; top:.6rem; bottom:-.4rem; border-left:4px solid var(--blue); }
+.motto { text-align:center; padding-bottom:3rem; }
+blockquote { margin:0; font-size:2.2rem; color:var(--blue); }
+audio { max-width:100%; }
+footer { padding:3rem 0; background:var(--navy); color:var(--white); }
+footer h2, footer a { color:var(--white); }
+@media (max-width:40rem) { .split { grid-template-columns:1fr; } .bar { position:static; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+.title { background:var(--navy); color:var(--white); padding:2.5rem 0; }
+.title h1 { font-size:clamp(2rem,5vw,3.2rem); }
+.page { padding-block:2rem 3rem; }
+.page h2 { margin-top:2rem; }
+.page img { display:block; max-width:100%; margin-inline:auto; }
+nav { flex-wrap:wrap; }
+nav a[aria-current] { text-decoration:underline; text-underline-offset:.4em; }
+table { width:100%; border-collapse:collapse; }
+th,td { padding:.55rem 0; border-bottom:1px solid var(--sky); text-align:left; }
+th { font-weight:400; } td { text-align:right; }
+.form { width:100%; height:80vh; min-height:36rem; border:1px solid var(--sky); }
+.pair { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:1rem; }
+.pair img { max-width:100%; }
