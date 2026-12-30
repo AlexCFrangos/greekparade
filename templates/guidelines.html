@@ -1,7 +1,7 @@
 {% extends "base.html" %}
-{% block title %}Parade guidelines | {% endblock %}
+{% block title %}Parade Guidelines | {% endblock %}
 {% block main %}
-<div class="title"><div class="wrap"><h1>Parade guidelines</h1></div></div>
+<div class="title"><div class="wrap"><h1>Parade Guidelines</h1></div></div>
 <div class="meander" aria-hidden="true"></div>
 <div class="wrap text page">
 <img src="{{ url_for('static', filename='images/band.jpg') }}" alt="Silhouette of a marching band followed by a dog">
@@ -21,13 +21,13 @@
 <p>Ethnic costume or blue and white <strong>only</strong>. Blue jeans and other casual street clothes are not permitted. Due to extensive media coverage, this will be enforced.</p>
 <h2>Banners</h2>
 <p>A banner must lead your group. You may make your own, but it must look professionally made, handsomely lettered or painted.</p>
-<h2>Route and pickup</h2>
+<h2>Route and Pickup</h2>
 <p>Report to the check-in booth near Macon Street, then to your holding place on Eastern Avenue between Haven and Macon Streets. Groups start marching at Macon Street, go three blocks to Ponca Street, turn right, pass St. Nicholas Greek Orthodox Church and continue one block, ending between Foster and Fait Streets. Cars and buses pick up participants on Oldham Street between Fait and Hudson Streets.</p>
-<h2>Reviewing stand</h2>
+<h2>Reviewing Stand</h2>
 <p>Do not stop there. All groups must continue to Fait Street, the parade end.</p>
-<h2>Drop-off and buses</h2>
+<h2>Drop-off and Buses</h2>
 <p>Call the Parade Hotline at {{ event.phone }} to arrange special drop-off and pickup. Buses may park in the Lenmar lot next to the O’Donnell and Oldham intersection, and may use Oldham Street to reach Foster, Fait or Hudson Streets for pickup. Oldham is an emergency route, so its center lanes must stay passable.</p>
-<h2 id="map">Route map</h2>
+<h2 id="map">Route Map</h2>
 <a href="{{ url_for('static', filename='images/route.jpg') }}"><img src="{{ url_for('static', filename='images/route.jpg') }}" alt="Map of the route along Eastern Avenue and Ponca Street; select to enlarge"></a>
 </div>
 {% endblock %}
