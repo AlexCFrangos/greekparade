@@ -5,7 +5,7 @@
         <h1>Maryland Greek Independence Day Parade</h1>
         <p class="when"><time datetime="{{ event.iso }}">{{ event.date }}, {{ event.time }}</time><br>Greektown, Baltimore</p>
         <p id="countdown" data-start="{{ event.iso }}" hidden></p>
-        <p><a class="button light" href="{{ url_for('register') }}">Register your group</a></p>
+        <p><a class="button light" href="{{ url_for('register') }}">Register Your Group</a></p>
       </div>
     </section>
     <div class="meander" aria-hidden="true"></div>
@@ -16,12 +16,10 @@
         <h2>A celebration in Greektown</h2>
         <p>Colorful, traditional costumes and ethnic pride of both young and old will fill the streets of Baltimore as the Greek-American community commemorates Greek Independence Day with a festive parade in Baltimore’s historic Greektown.</p>
         <p>We mark the {{ event.anniversary }} year since Greece’s declaration of independence from Ottoman Turkish rule. Greeks and Philhellenes gather on this solemn, yet joyous, occasion to remember our ancestors’ sacrifices in defeating the tyranny of slavery.</p>
-      </div>
-    </section>
 
-    <section class="wrap text">
-      <p>They protected and preserved the ideals of Greece, the birthplace of Freedom and Democracy. Greek Independence Day is celebrated in every corner of the world and we bear the responsibilities as our Greek and Philhellenic forefathers did to further this legacy. We welcome one and all, especially our children, inheritors of our traditions and future guarantors of these ideals.</p>
-      <p>The parade features dance groups in ethnic costumes, children’s groups, and Orthodox clergy from the Baltimore-Washington area. These groups come from as far away as Ocean City, Hagerstown, and Frederick, Maryland; Washington, D.C.; Falls Church and Fredericksburg, Virginia; as well as Lancaster and York, Pennsylvania. Delicious ethnic food will also be available.</p>
+        <p>They protected and preserved the ideals of Greece, the birthplace of Freedom and Democracy. Greek Independence Day is celebrated in every corner of the world and we bear the responsibilities as our Greek and Philhellenic forefathers did to further this legacy. We welcome one and all, especially our children, inheritors of our traditions and future guarantors of these ideals.</p>
+        <p>The parade features dance groups in ethnic costumes, children’s groups, and Orthodox clergy from the Baltimore-Washington area. These groups come from as far away as Ocean City, Hagerstown, and Frederick, Maryland; Washington, D.C.; Falls Church and Fredericksburg, Virginia; as well as Lancaster and York, Pennsylvania. Delicious ethnic food will also be available.</p>
+      </div>
     </section>
 
     <section id="route" class="band">
@@ -42,7 +40,7 @@
       <blockquote>“Spirit of America, Legacy of Greece, Freedom and Democracy for All!”</blockquote>
       <p>Honoring our ancestors’ sacrifices to preserve the ideals of Freedom and Democracy.<br>Commemorating the {{ event.anniversary }} anniversary of Greek Independence, March 25, 1821.</p>
       <p>The September 2004 issue of Baltimore Magazine included this parade in its <a href="{{ url_for('static', filename='docs/101ways.pdf') }}">“101 Ways to be a True Baltimorean”</a> list.</p>
-      <p>Read the <a href="http://www.whitehouse.gov/the_press_office/Presidential-Proclamation-Greek-Independence-Day">2009 Presidential Proclamation on Greek Independence Day</a>.</p>
+      <p>Read the <a href="https://www.whitehouse.gov/presidential-actions/2026/03/greek-independence-day-a-national-day-of-celebration-of-greek-and-american-democracy-2026/">2026 Presidential Proclamation on Greek Independence Day</a>.</p>
       <div class="pair">
         <img src="{{ url_for('static', filename='images/arlington.jpg') }}" alt="A sentinel at the Tomb of the Unknown Soldier, Arlington">
         <img src="{{ url_for('static', filename='images/athens.jpg') }}" alt="An Evzone guard at the Tomb of the Unknown Soldier, Athens">
